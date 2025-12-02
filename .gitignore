@@ -13,3 +13,4 @@ gui_updater.exe
 .vscode/
 .git
 scripts/
+generate_manifest.py
